@@ -1,3 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 :root {
   /* BRAND */
   --brand-light: #59b2ff;
@@ -48,13 +54,101 @@
   --font-size-body-sm: 14px;
   --font-size-body-xs: 12px;
 
-
   /* FONT WEIGHT */
   --font-weight-regular: 400;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
 
-
   /* LINE HEIGHT */
   --line-height-auto: normal;
- }
+}
+
+body {
+  background-color: var(--shape-body);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#main-container {
+  height: 95vh;
+  width: 60vw;
+  display: flex;
+  padding: 1rem;
+  justify-content: center;
+}
+
+#logo-div {
+  height: 80%;
+  width: 40%;
+  background-color: var(--shape-background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px 0 0 15px;
+}
+
+#logo {
+  background: url(assets/Background.png) center/cover no-repeat;
+  height: 90%;
+  width: 90%;
+  padding: 1rem;
+  border-radius: 15px;
+}
+
+#form {
+  height: 100%;
+  width: 60%;
+  background-color: var(--shape-background);
+  padding: 1rem;
+}
+
+#form-content {
+  background-color: var(--shape-body);
+  border-radius: 15px;
+  height: 98%;
+  padding: 2rem;
+}
+
+.logo-icon {
+  height: 40px;
+  width: 40px;
+}
+
+.logo-text h2 {
+  font: var(--font-size-logo)/var(--line-height-auto) var(--font-logo);
+  color: var(--pink);
+}
+
+.logo-text p {
+  font: var(--font-size-body-sm)/var(--line-height-auto) var(--font-body);
+  color: var(--text-heading);
+}
+
+.form-header h2 {
+  font: var(--font-weight-bold)
+    var(--font-size-heading-md)/var(--line-height-auto) var(--font-heading);
+  color: var(--text-heading);
+  margin-bottom: 40px;
+}
+
+.section-header-div {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.section-header-div svg {
+  color: var(--input-placeholder);
+  stroke-width: 2px;
+}
+.section-header {
+  font: var(--font-weight-bold)
+    var(--font-size-heading-sm)/var(--line-height-auto) var(--font-heading);
+  color: var(--text-heading);
+}
+
+.input-label p {
+  font: var(--font-weight-regular)/var(--line-height-auto) var(--font-body);
+}
