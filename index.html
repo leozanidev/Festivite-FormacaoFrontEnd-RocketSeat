@@ -43,9 +43,53 @@
             </div>
             <div class="input-area">
               <label class="input-label">
-                <p>Título</p>
-                <input type="text" />
+                <span>Título</span>
+                <input type="text" placeholder="Nome do evento" />
               </label>
+            </div>
+            <div class="double-input">
+              <div class="input-area">
+                <label class="input-label">
+                  <span>Início</span>
+                  <input type="text" placeholder="DD/MM/AAAA,--:--" />
+                </label>
+              </div>
+              <div class="input-area">
+                <label class="input-label">
+                  <span>Fim</span>
+                  <input type="text" placeholder="DD/MM/AAAA,--:--" />
+                </label>
+              </div>
+            </div>
+            <div class="double-input">
+              <div class="input-area">
+                <fieldset class="tipo-select">
+                  <legend>Tipo</legend>
+                  <div class="fieldset-grid">
+                    <label>
+                      <input
+                        type="radio"
+                        name="tipo"
+                        value="presencial"
+                        checked
+                      />
+                      <i data-lucide="building-2"></i>
+                      <span>Presencial</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="tipo" value="online" />
+                      <i data-lucide="video"></i>
+                      <span>Online</span>
+                    </label>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="input-area">
+                <label class="input-label">
+                  <span>Local</span>
+                  <input type="text" placeholder="Link ou endereço" />
+                </label>
+              </div>
             </div>
           </section>
         </div>

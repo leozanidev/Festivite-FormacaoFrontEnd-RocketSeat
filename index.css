@@ -102,6 +102,7 @@ body {
   width: 60%;
   background-color: var(--shape-background);
   padding: 1rem;
+  border-radius: 0 15px 15px 15px;
 }
 
 #form-content {
@@ -133,22 +134,79 @@ body {
   margin-bottom: 40px;
 }
 
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .section-header-div {
   display: flex;
   gap: 0.5rem;
   align-items: center;
+  margin-bottom: 1rem;
 }
 
 .section-header-div svg {
   color: var(--input-placeholder);
   stroke-width: 2px;
 }
+
 .section-header {
   font: var(--font-weight-bold)
     var(--font-size-heading-sm)/var(--line-height-auto) var(--font-heading);
   color: var(--text-heading);
 }
 
-.input-label p {
-  font: var(--font-weight-regular)/var(--line-height-auto) var(--font-body);
+.input-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-label span {
+  font: var(--font-weight-regular)
+    var(--font-size-body-sm)/var(--line-height-auto) var(--font-body);
+  color: var(--text-body);
+}
+
+.input-label input {
+  padding: 0.5rem;
+  border: 2px solid var(--input-stroke);
+  outline: none;
+  border-radius: 5px;
+  background-color: var(--input-base);
+  color: var(--input-placeholder);
+}
+
+.input-label input::placeholder {
+  color: var(--input-placeholder);
+}
+
+.double-input {
+  width: 100%;
+  display: flex;
+  gap: 2.5rem;
+}
+
+.tipo-select {
+  color: var(--text-body);
+  font: var(--font-weight-regular)
+    var(--font-size-body-sm)/var(--line-height-auto) var(--font-body);
+}
+
+.tipo-select svg {
+  color: var(--input-placeholder);
+  stroke-width: 1px;
+  width: 10px;
+  height: 10px;
+}
+
+.tipo-select fieldset {
+  border: none;
+}
+
+.fieldset-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
